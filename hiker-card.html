@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HIKard | Hikers Heaven</title>
+    <meta name="description" content="A premium travel agency providing luxurious, calm, and modern travel experiences.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css?v=2">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/MotionPathPlugin.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/gh/studio-freight/lenis@1.0.27/bundled/lenis.min.js"></script>
+</head>
+<body>
+    <div class="bg-gradient"></div>
+
+    <nav class="navbar glass">
+        <div class="logo">
+            <a href="index.html">
+                <img src="assets/hikers%20logo.png" alt="Hikers Heaven Logo" style="height: 80px; width: auto;">
+            </a>
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="hiker-card.html">HIKard</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <button class="nav-btn">Book Now</button>
+    </nav>
+
+    <div id="smooth-wrapper">
+        <div id="smooth-content">
+
+            <!-- Empty spacer for nav -->
+            <div style="height: 150px;"></div>
+
+            <!-- Hiker Card Section -->
+            <section id="hiker-card" class="section-padding">
+                <div class="container">
+
+                    
+                    <div class="arch-container fade-up">
+                        <div class="arch-card card-gold" 
+                             data-title="HIKARD NAVIGATOR" 
+                             data-validity="07 - Years"
+                             data-desc="Perfect for: Luxury travelers, honeymooners, and global explorers."
+                             data-benefits="05-Day International Package **OR** Cordelia Cruise Experience|05 Nights Domestic Stay at 3-Star Hotels **OR** 03 Nights stay at our own luxury resorts|₹10,000 Flight Voucher|4 Complimentary Dinners|At preferred premium hotels"
+                             data-img="assets/Premium%20gold%20and%20black.png">
+                            <img src="assets/Premium%20gold%20and%20black.png" alt="Sovereign Gold">
+                        </div>
+
+                        <div class="arch-card card-onyx" 
+                             data-title="HIKARD VOYAGER" 
+                             data-validity="07 - Years"
+                             data-desc="Perfect for: Families, frequent travelers, and experience seekers."
+                             data-benefits="5 Nights Domestic Stay|Custom domestic holiday **OR** Fixed destination|• packages|• Delhi – Agra|• Rajasthan|• Goa|₹10,000 Flight Voucher|Alappuzha Luxury Dinner Cruise (For 2 Adults)"
+                             data-img="assets/Elite%20HI%20Kard.png">
+                            <img src="assets/Elite%20HI%20Kard.png" alt="Elite Onyx">
+                        </div>
+
+                        <div class="arch-card card-royal" 
+                             data-title="HIKARD EXPLORER" 
+                             data-validity="04 - Years"
+                             data-desc="Perfect for: First-time travelers, couples, and short getaway lovers."
+                             data-benefits="03 Nights Domestic Stay|Stay at a 3-Star Hotel **OR** 02 Nights stay at our|own premium properties|₹10,000 Flight Voucher|₹2,000 Amazon Voucher"
+                             data-img="assets/purple%20HIKard.png">
+                            <img src="assets/purple%20HIKard.png" alt="Royal Amethyst">
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+
+            <!-- Card Details Modal -->
+            <div class="modal" id="cardModal">
+                <div class="modal-content">
+                    <button class="close-modal" id="closeModal">&times;</button>
+                    <img src="" alt="Selected Card" class="modal-card-img" id="modalImg">
+                    <div class="modal-info">
+                        <div style="display: flex; align-items: baseline; gap: 15px; margin-bottom: 20px;">
+                            <h2 id="modalTitle" style="margin: 0;">Card Name</h2>
+                            <span id="modalValidity" class="validity-tag">00 Years</span>
+                        </div>
+                        <p id="modalDesc">Card Description goes here.</p>
+                        <h3>Exclusive Benefits</h3>
+                        <ul class="benefit-list" id="modalBenefits">
+                            <!-- Benefits will be injected here -->
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <footer>
+                <div class="container footer-grid">
+                    <div class="footer-col">
+                        <div class="footer-logo">
+                            <a href="index.html">
+                                <img src="assets/hikers%20logo.png" alt="Hikers Heaven Logo"
+                                    style="height: 80px; width: auto;">
+                            </a>
+                        </div>
+                        <p class="footer-desc">Crafting premium, luxurious, and calm travel experiences for the modern explorer.</p>
+                    </div>
+
+                    <div class="footer-col">
+                        <h3>Quick Links</h3>
+                        <ul>
+                            <li><a href="index.html">Home</a></li>
+                            <li><a href="hiker-card.html" class="active">HIKard</a></li>
+                            <li><a href="about.html">About</a></li>
+                            <li><a href="contact.html">Contact</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h3>Contact Us</h3>
+                        <div class="contact-item">
+                            <div class="icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+                            </div>
+                            <div>
+                                <p><a href="https://www.instagram.com/hikersheavenholidays?igsh=YTg3eHJvdjlzcjZr&utm_source=qr" target="_blank">Instagram</a></p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                            </div>
+                            <div>
+                                <p>+91 96332 73016</p>
+                                <p>+91 85903 06874</p>
+                                <p>+91 86061 62779</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="container footer-bottom">
+                    <p>&copy; 2026 Hikers Heaven. All rights reserved.</p>
+                    <p>Designed & Maintained By <span class="highlight">Hikers Heaven Team</span></p>
+                </div>
+            </footer>
+
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
